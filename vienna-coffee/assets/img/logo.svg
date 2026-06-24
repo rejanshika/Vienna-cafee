@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 250" fill="none">
+  <!-- arch frame -->
+  <path d="M60 150 L60 60 Q60 18 110 18 Q160 18 160 60 L160 150 Z" stroke="#c9a063" stroke-width="2.5"/>
+  <path d="M68 148 L68 62 Q68 28 110 28 Q152 28 152 62 L152 148" stroke="#c9a063" stroke-width="1"/>
+  <!-- branch stem -->
+  <path d="M110 30 C110 48 100 60 96 74 M110 44 C118 52 124 56 130 60 M104 70 C98 78 92 84 88 92 M112 78 C120 84 126 90 130 98 M106 96 C102 104 100 110 100 120" stroke="#7a4a22" stroke-width="2" stroke-linecap="round"/>
+  <!-- leaves -->
+  <path d="M96 74 C84 66 74 70 70 82 C82 88 92 84 96 74 Z" fill="#5f7d4a"/>
+  <path d="M130 60 C142 54 152 60 154 72 C142 76 132 70 130 60 Z" fill="#6b8a50"/>
+  <path d="M130 98 C142 94 150 100 151 110 C140 113 132 107 130 98 Z" fill="#5f7d4a"/>
+  <!-- cherries -->
+  <g>
+    <circle cx="96" cy="86" r="9" fill="#9e2b2b"/><circle cx="93" cy="83" r="2.4" fill="#d96b6b"/>
+    <circle cx="118" cy="86" r="9" fill="#8f2424"/><circle cx="115" cy="83" r="2.4" fill="#cf6060"/>
+    <circle cx="88" cy="104" r="9" fill="#8f2424"/><circle cx="85" cy="101" r="2.4" fill="#cf6060"/>
+    <circle cx="110" cy="106" r="9.5" fill="#a32f2f"/><circle cx="107" cy="103" r="2.6" fill="#dd7474"/>
+    <circle cx="130" cy="104" r="9" fill="#8f2424"/><circle cx="127" cy="101" r="2.4" fill="#cf6060"/>
+    <circle cx="102" cy="124" r="9" fill="#9e2b2b"/><circle cx="99" cy="121" r="2.4" fill="#d96b6b"/>
+  </g>
+  <!-- wordmark -->
+  <text x="110" y="200" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="700" letter-spacing="2" fill="#f5ead6">VIENNA</text>
+  <text x="110" y="226" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" letter-spacing="6" fill="#dd9c52">SPECIALTY COFFEE</text>
+</svg>

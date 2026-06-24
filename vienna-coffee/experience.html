@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Experience — Vienna Specialty Coffee</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,900;1,9..144,400;1,9..144,600&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+</head>
+<body>
+  <div class="cursor" data-cursor></div>
+  <div class="curtain" data-curtain>
+    <img class="curtain__logo" src="assets/img/logo.svg" alt="Vienna" />
+    <span class="curtain__word">Experience</span>
+    <div class="curtain__bar"><span data-curtain-bar></span></div>
+  </div>
+  <button class="sound-toggle" data-sound-toggle>🔊 Sound</button>
+
+  <header class="topbar">
+    <a href="index.html" class="topbar__logo" aria-label="Vienna Specialty Coffee"><img src="assets/img/logo.svg" alt="Vienna" /></a>
+    <nav class="topbar__links">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="story.html">Our Story</a>
+      <a href="experience.html" class="active">Experience</a>
+      <a href="location.html">Location</a>
+    </nav>
+  </header>
+
+  <section class="page-hero">
+    <p class="page-hero__eyebrow" data-reveal>The Vienna Experience</p>
+    <h1 class="page-hero__title" data-giant>PAUSE</h1>
+    <p class="page-hero__sub" data-reveal>A better pause, built into the day — arrive softly, choose your pace, and stay a little longer than you planned.</p>
+  </section>
+
+  <section class="experience section--light">
+    <div class="exp-grid">
+      <article class="exp-card" data-reveal><span>01</span><h3>Arrive Softly</h3><p>Leave the street noise at the door and settle into warm light.</p></article>
+      <article class="exp-card" data-reveal><span>02</span><h3>Choose Your Pace</h3><p>A quick espresso, a slow latte, something baked, or a table for two.</p></article>
+      <article class="exp-card" data-reveal><span>03</span><h3>Stay A Little</h3><p>The room is designed for conversation, quiet work, and unhurried minutes.</p></article>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="gallery">
+    <p class="eyebrow center" data-reveal>Inside Vienna</p>
+    <h2 class="h2 center" data-reveal>A Few Quiet Moments</h2>
+    <div class="gallery__grid">
+      <figure class="g g1" data-reveal><img src="assets/img/experience1.webp" alt="Inside Vienna" /></figure>
+      <figure class="g g2" data-reveal><img src="assets/img/experience2.webp" alt="Inside Vienna" /></figure>
+      <figure class="g g3" data-reveal><img src="assets/img/experience3.webp" alt="Inside Vienna" /></figure>
+      <figure class="g g4" data-reveal><img src="assets/img/experience4.webp" alt="Inside Vienna" /></figure>
+      <figure class="g g5" data-reveal><img src="assets/img/experience5.webp" alt="Inside Vienna" /></figure>
+      <figure class="g g6" data-reveal><img src="assets/img/experience6.webp" alt="Inside Vienna" /></figure>
+    </div>
+  </section>
+
+  <section class="cta">
+    <span class="stroke stroke--c1"></span><span class="stroke stroke--c2"></span>
+    <p class="eyebrow center" data-reveal>Come Sit With Us</p>
+    <h2 class="cta__title" data-reveal>Find Your Table At Vienna.</h2>
+    <div class="center cta__actions" data-reveal>
+      <a href="menu.html" class="pill pill--lg">View Full Menu →</a>
+      <a href="location.html" class="pill pill--ghost pill--lg">Get Directions</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <div class="footer__logo-wrap"><img class="footer__mark" src="assets/img/logo.svg" alt="Vienna" /><span class="footer__logo">Vienna<i>.</i></span></div>
+        <p>Slow mornings and good coffee, in the heart of Balewadi, Pune.</p>
+        <address class="footer__address">Shop No. 02, Vienna Specialty Coffee,<br/>Celestial One Building, Madhuban Society Rd,<br/>Patil Nagar, Balewadi, Pune, Maharashtra 411045<br/><a href="https://maps.app.goo.gl/frXCgHKVQp61jD3B6" target="_blank" rel="noopener">Get directions →</a></address>
+        <div class="footer__social"><a href="https://www.instagram.com/vienna_specialty_coffee/?hl=en" target="_blank" rel="noopener">Instagram</a><a href="https://wa.me/919623325634" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:ajayraskarsai@gmail.com">Email</a></div>
+      </div>
+      <div class="footer__col"><h4>Explore</h4><a href="index.html" class="footer__link">Home</a><a href="menu.html" class="footer__link">Menu</a><a href="story.html" class="footer__link">Our Story</a></div>
+      <div class="footer__col"><h4>Hours</h4><p>Mon–Fri · 8am – 11pm</p><p>Sat–Sun · 8am – 12am</p></div>
+      <div class="footer__col"><h4>Contact</h4><p>+91 96233 25634</p><p>ajayraskarsai@gmail.com</p></div>
+    </div>
+    <div class="footer__bottom"><span>© 2026 Vienna Specialty Coffee</span><a href="index.html" class="footer__link">Home ↑</a></div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

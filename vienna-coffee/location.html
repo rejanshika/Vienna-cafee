@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Location — Vienna Specialty Coffee</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,900;1,9..144,400;1,9..144,600&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+</head>
+<body>
+  <div class="cursor" data-cursor></div>
+  <div class="curtain" data-curtain>
+    <img class="curtain__logo" src="assets/img/logo.svg" alt="Vienna" />
+    <span class="curtain__word">Visit Us</span>
+    <div class="curtain__bar"><span data-curtain-bar></span></div>
+  </div>
+  <button class="sound-toggle" data-sound-toggle>🔊 Sound</button>
+
+  <header class="topbar">
+    <a href="index.html" class="topbar__logo" aria-label="Vienna Specialty Coffee"><img src="assets/img/logo.svg" alt="Vienna" /></a>
+    <nav class="topbar__links">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="story.html">Our Story</a>
+      <a href="experience.html">Experience</a>
+      <a href="location.html" class="active">Location</a>
+    </nav>
+  </header>
+
+  <section class="page-hero">
+    <p class="page-hero__eyebrow" data-reveal>Find Us</p>
+    <h1 class="page-hero__title" data-giant>VISIT</h1>
+    <p class="page-hero__sub" data-reveal>We're in Balewadi, Pune. Open early, open late — come for the coffee, stay for the feeling.</p>
+  </section>
+
+  <section class="loc section--light">
+    <div class="loc__card">
+      <div class="loc__row" data-reveal><h4>Address</h4><p>Shop No. 02, Vienna Specialty Coffee,<br/>Celestial One Building, Madhuban Society Rd,<br/>Patil Nagar, Balewadi, Pune,<br/>Maharashtra 411045</p></div>
+      <div class="loc__row" data-reveal><h4>Hours</h4><p>Mon – Fri · 8:00 am – 11:00 pm<br/>Sat – Sun · 8:00 am – 12:00 am</p></div>
+      <div class="loc__row" data-reveal><h4>Phone</h4><p>+91 96233 25634</p></div>
+      <div class="loc__row" data-reveal><h4>Email</h4><p>ajayraskarsai@gmail.com</p></div>
+      <div class="loc__row" data-reveal>
+        <a href="https://maps.app.goo.gl/frXCgHKVQp61jD3B6" class="pill pill--lg" target="_blank" rel="noopener">Get directions →</a>
+      </div>
+    </div>
+    <a class="loc__map" data-reveal href="https://maps.app.goo.gl/frXCgHKVQp61jD3B6" target="_blank" rel="noopener">
+      <img src="assets/img/cafe-interior.webp" alt="Vienna Specialty Coffee, Balewadi, Pune" />
+      <div class="loc__pin"><span>📍 Vienna · Balewadi</span></div>
+    </a>
+  </section>
+
+  <section class="news">
+    <div class="news__inner">
+      <div>
+        <p class="eyebrow" data-reveal>Stay in the loop</p>
+        <h2 class="h2" data-reveal>Slow mornings, in your inbox.</h2>
+      </div>
+      <form class="news__form" data-reveal onsubmit="return false">
+        <input type="email" placeholder="you@email.com" aria-label="Email" />
+        <button class="pill" type="submit">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <div class="footer__logo-wrap"><img class="footer__mark" src="assets/img/logo.svg" alt="Vienna" /><span class="footer__logo">Vienna<i>.</i></span></div>
+        <p>Slow mornings and good coffee, in the heart of Balewadi, Pune.</p>
+        <address class="footer__address">Shop No. 02, Vienna Specialty Coffee,<br/>Celestial One Building, Madhuban Society Rd,<br/>Patil Nagar, Balewadi, Pune, Maharashtra 411045<br/><a href="https://maps.app.goo.gl/frXCgHKVQp61jD3B6" target="_blank" rel="noopener">Get directions →</a></address>
+        <div class="footer__social"><a href="https://www.instagram.com/vienna_specialty_coffee/?hl=en" target="_blank" rel="noopener">Instagram</a><a href="https://wa.me/919623325634" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:ajayraskarsai@gmail.com">Email</a></div>
+      </div>
+      <div class="footer__col"><h4>Explore</h4><a href="index.html" class="footer__link">Home</a><a href="menu.html" class="footer__link">Menu</a><a href="story.html" class="footer__link">Our Story</a></div>
+      <div class="footer__col"><h4>Hours</h4><p>Mon–Fri · 8am – 11pm</p><p>Sat–Sun · 8am – 12am</p></div>
+      <div class="footer__col"><h4>Contact</h4><p>+91 96233 25634</p><p>ajayraskarsai@gmail.com</p></div>
+    </div>
+    <div class="footer__bottom"><span>© 2026 Vienna Specialty Coffee</span><a href="index.html" class="footer__link">Home ↑</a></div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

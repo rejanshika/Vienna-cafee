@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vienna — Specialty Coffee</title>
+  <meta name="description" content="Vienna Specialty Coffee — Crafted with precision. Served with passion. Balewadi, Pune." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,900;1,9..144,400;1,9..144,600&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+</head>
+<body>
+  <div class="cursor" data-cursor></div>
+
+  <!-- Curtain (intro + transitions) -->
+  <div class="curtain" data-curtain>
+    <img class="curtain__logo" src="assets/img/logo.svg" alt="Vienna" />
+    <span class="curtain__word">Vienna</span>
+    <div class="curtain__bar"><span data-curtain-bar></span></div>
+  </div>
+
+  <button class="sound-toggle" data-sound-toggle>🔊 Sound</button>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero__frame">
+      <header class="nav nav--split">
+        <a href="index.html" class="nav__logo-img" aria-label="Vienna Specialty Coffee">
+          <img src="assets/img/logo.svg" alt="Vienna" />
+        </a>
+        <nav class="nav__right">
+          <a href="story.html">Our Story</a>
+          <a href="menu.html">Menu</a>
+          <a href="experience.html">Experience</a>
+          <a href="location.html" class="nav__cart">Visit Us</a>
+        </nav>
+      </header>
+
+      <h1 class="hero__giant" data-giant>VIENNA</h1>
+
+      <div class="hero__steam"><span class="steam"></span><span class="steam"></span><span class="steam"></span></div>
+
+      <div class="hero__products">
+        <div class="hero-product hero-product--1" data-float>
+          <img src="assets/img/hazelnut-cut.png" alt="Hazelnut Frappe" />
+        </div>
+        <div class="hero-product hero-product--2" data-float>
+          <img src="assets/img/cappuchino-cut.png" alt="Cappuccino" />
+        </div>
+      </div>
+
+      <div class="hero__copy" data-reveal>
+        <p class="hero__tag">Slow down. Enjoy Vienna.</p>
+        <p class="hero__line">Crafted with precision and served with passion — every cup, made to make you pause.</p>
+      </div>
+      <a href="menu.html" class="pill pill--lg hero__cta" data-reveal>Explore Menu →</a>
+
+      <span class="stroke stroke--1"></span>
+      <span class="stroke stroke--2"></span>
+      <span class="stroke stroke--3"></span>
+      <span class="stroke stroke--4"></span>
+
+      <!-- background coffee stickers + drifting beans -->
+      <img class="bg-sticker" src="assets/img/hazelnut-cut.png" style="--w:230px;--rot:15deg;left:-3%;bottom:-7%;" alt="" aria-hidden="true" />
+      <img class="bg-sticker" src="assets/img/cappuchino-cut.png" style="--w:190px;--rot:-18deg;right:-2%;top:10%;" alt="" aria-hidden="true" />
+      <span class="bean" style="left:13%;top:26%;--bd:8s;"></span>
+      <span class="bean" style="right:18%;bottom:22%;--bd:10s;"></span>
+      <span class="bean" style="left:30%;bottom:14%;--bd:9s;"></span>
+    </div>
+  </section>
+
+  <!-- ===== MARQUEE ===== -->
+  <div class="marquee">
+    <div class="marquee__track">
+      <span>Single-Origin Roasts</span><i>✦</i><span>Baked In-House</span><i>✦</i><span>Slow Mornings</span><i>✦</i>
+      <span>Single-Origin Roasts</span><i>✦</i><span>Baked In-House</span><i>✦</i><span>Slow Mornings</span><i>✦</i>
+    </div>
+  </div>
+
+  <!-- ===== STORY TEASER ===== -->
+  <section class="split section--light" id="intro">
+    <div class="split__text">
+      <p class="eyebrow" data-reveal>The Vienna Room</p>
+      <h2 class="h2" data-reveal>More Than Coffee. A Place To Pause.</h2>
+      <p class="lead" data-reveal>We built Vienna as a quiet escape from the rush — a corner of the city where the light is soft, the espresso is exact, and time slows to the pace of a good conversation.</p>
+      <a href="story.html" class="pill" data-reveal>Read our story →</a>
+    </div>
+    <div class="split__media" data-reveal><img src="assets/img/cafe-interior.webp" alt="The Vienna room" /></div>
+  </section>
+
+  <!-- ===== EXPLORE CARDS (links to pages) ===== -->
+  <section>
+    <div class="menu__head" style="padding: 2rem clamp(1.4rem,5vw,5rem) 0">
+      <p class="eyebrow" data-reveal>Explore Vienna</p>
+      <h2 class="h2" data-reveal>Every Corner, Its Own Page.</h2>
+    </div>
+    <div class="cards">
+      <a class="cat-card" href="menu.html" data-reveal>
+        <img src="assets/img/coffeemachine.webp" alt="Menu" />
+        <div class="cat-card__overlay"><h3>The Menu</h3><span>90+ drinks &amp; plates →</span></div>
+      </a>
+      <a class="cat-card" href="experience.html" data-reveal>
+        <img src="assets/img/experience3.webp" alt="Experience" />
+        <div class="cat-card__overlay"><h3>The Experience</h3><span>Inside the room →</span></div>
+      </a>
+      <a class="cat-card" href="location.html" data-reveal>
+        <img src="assets/img/experience4.webp" alt="Location" />
+        <div class="cat-card__overlay"><h3>Visit Us</h3><span>Balewadi, Pune →</span></div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="cta">
+    <span class="stroke stroke--c1"></span><span class="stroke stroke--c2"></span>
+    <p class="eyebrow center" data-reveal>Come Sit With Us</p>
+    <h2 class="cta__title" data-reveal>Your Next Favorite Coffee Awaits.</h2>
+    <div class="center cta__actions" data-reveal>
+      <a href="menu.html" class="pill pill--lg">View Full Menu →</a>
+      <a href="location.html" class="pill pill--ghost pill--lg">Get Directions</a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <div class="footer__logo-wrap"><img class="footer__mark" src="assets/img/logo.svg" alt="Vienna" /><span class="footer__logo">Vienna<i>.</i></span></div>
+        <p>Slow mornings and good coffee, in the heart of Balewadi, Pune.</p>
+        <address class="footer__address">Shop No. 02, Vienna Specialty Coffee,<br/>Celestial One Building, Madhuban Society Rd,<br/>Patil Nagar, Balewadi, Pune, Maharashtra 411045<br/><a href="https://maps.app.goo.gl/frXCgHKVQp61jD3B6" target="_blank" rel="noopener">Get directions →</a></address>
+        <div class="footer__social"><a href="https://www.instagram.com/vienna_specialty_coffee/?hl=en" target="_blank" rel="noopener">Instagram</a><a href="https://wa.me/919623325634" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:ajayraskarsai@gmail.com">Email</a></div>
+      </div>
+      <div class="footer__col"><h4>Explore</h4><a href="menu.html" class="footer__link">Menu</a><a href="story.html" class="footer__link">Our Story</a><a href="experience.html" class="footer__link">Experience</a></div>
+      <div class="footer__col"><h4>Hours</h4><p>Mon–Fri · 8am – 11pm</p><p>Sat–Sun · 8am – 12am</p></div>
+      <div class="footer__col"><h4>Contact</h4><p>+91 96233 25634</p><p>ajayraskarsai@gmail.com</p></div>
+    </div>
+    <div class="footer__bottom"><span>© 2026 Vienna Specialty Coffee</span><a href="#hero" class="footer__link">Back to top ↑</a></div>
+  </footer>
+
+  <!-- Beanie the mascot -->
+  <button class="mascot" data-mascot aria-label="Say hi to Beanie">
+    <span class="mascot__bubble">Welcome to Vienna!</span>
+    <svg viewBox="0 0 100 120" xmlns="http://www.w3.org/2000/svg">
+      <g fill="none" stroke="#e6cfa8" stroke-width="3" stroke-linecap="round">
+        <path class="m-steam" d="M42 18 q-6 -8 0 -16" />
+        <path class="m-steam2" d="M58 18 q6 -8 0 -16" />
+      </g>
+      <path d="M22 34 h56 l-5 64 a10 10 0 0 1 -10 9 h-26 a10 10 0 0 1 -10 -9 z" fill="#f5ead6" stroke="#3a2210" stroke-width="3" />
+      <ellipse cx="50" cy="36" rx="28" ry="7" fill="#6f4226" stroke="#3a2210" stroke-width="3" />
+      <path d="M78 44 q16 2 14 18 q-2 14 -16 14" fill="none" stroke="#3a2210" stroke-width="6" stroke-linecap="round" />
+      <circle cx="32" cy="72" r="4" fill="#dd9c52" opacity=".6" />
+      <circle cx="68" cy="72" r="4" fill="#dd9c52" opacity=".6" />
+      <g fill="#3a2210">
+        <ellipse class="m-eye" cx="40" cy="64" rx="4" ry="5" />
+        <ellipse class="m-eye" cx="60" cy="64" rx="4" ry="5" />
+      </g>
+      <path d="M40 76 q10 10 20 0" fill="none" stroke="#3a2210" stroke-width="3" stroke-linecap="round" />
+    </svg>
+  </button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu — Vienna Specialty Coffee</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,900;1,9..144,400;1,9..144,600&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+</head>
+<body>
+  <div class="cursor" data-cursor></div>
+  <div class="curtain" data-curtain>
+    <img class="curtain__logo" src="assets/img/logo.svg" alt="Vienna" />
+    <span class="curtain__word">Menu</span>
+    <div class="curtain__bar"><span data-curtain-bar></span></div>
+  </div>
+  <button class="sound-toggle" data-sound-toggle>🔊 Sound</button>
+
+  <header class="topbar">
+    <a href="index.html" class="topbar__logo" aria-label="Vienna Specialty Coffee"><img src="assets/img/logo.svg" alt="Vienna" /></a>
+    <nav class="topbar__links">
+      <a href="index.html">Home</a>
+      <a href="menu.html" class="active">Menu</a>
+      <a href="story.html">Our Story</a>
+      <a href="experience.html">Experience</a>
+      <a href="location.html">Location</a>
+    </nav>
+  </header>
+
+  <section class="page-hero">
+    <p class="page-hero__eyebrow" data-reveal>The Full Menu</p>
+    <h1 class="page-hero__title" data-giant>MENU</h1>
+    <p class="page-hero__sub" data-reveal>Espresso bar to bake house — every drink and plate we serve, in one place. Prices in ₹.</p>
+  </section>
+
+  <div class="menu-page">
+    <nav class="menu-nav">
+      <a href="#espresso-bar" class="active">Espresso Bar</a>
+      <a href="#cold-coffee">Cold Coffee</a>
+      <a href="#manual-brewing">Manual Brewing</a>
+      <a href="#frappe">Frappes</a>
+      <a href="#hot-chocolate">Hot Chocolate</a>
+      <a href="#specialty-tea">Tea</a>
+      <a href="#matcha">Matcha</a>
+      <a href="#mojito">Mojitos</a>
+      <a href="#iced-tea">Iced Tea</a>
+      <a href="#milkshakes">Milkshakes</a>
+      <a href="#juices">Fresh Juices</a>
+      <a href="#first-bite">First Bite</a>
+      <a href="#sandwiches">Sandwiches</a>
+      <a href="#burgers">Burgers</a>
+      <a href="#pasta">Pasta</a>
+      <a href="#bake-house">Bake House</a>
+      <a href="#breads">Breads</a>
+      <a href="#breakfast">Breakfast</a>
+    </nav>
+
+    <div class="menu-content">
+      <section class="cat" id="espresso-bar">
+      <div class="cat__head" data-reveal><h2>Espresso Bar</h2><span class="cat__rule"></span></div>
+      <div class="cat__items">
+        <div class="mrow" data-reveal><span class="mrow__name">Espresso</span><span class="mrow__price">₹170</span><span class="mrow__desc">A strong, concentrated coffee shot.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Americano</span><span class="mrow__price">₹190</span><span class="mrow__desc">Espresso diluted with hot water for a smooth coffee taste.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Cortado</span><span class="mrow__price">₹195</span><span class="mrow__desc">Espresso balanced with a small amount of warm milk.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Flat White</span><span class="mrow__price">₹195</span><span class="mrow__desc">A smooth espresso drink with velvety steamed milk.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Cappuccino</span><span class="mrow__price">₹195</span><span class="mrow__desc">Espresso with steamed milk and a light foam top.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Latte</span><span class="mrow__price">₹205</span><span class="mrow__desc">Espresso with steamed milk for a creamy finish.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Spanish Latte</span><span class="mrow__price">₹255</span><span class="mrow__desc">A sweet, creamy latte with a rich coffee flavour.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Cafe Mocha</span><span class="mrow__price">₹245</span><span class="mrow__desc">Espresso blended with chocolate and milk.</span></div>
+      </div>
+    </section>
+
+    <section class="cat" id="cold-coffee">
+      <div class="cat__head" data-reveal><h2>Cold Coffee</h2><span class="cat__rule"></span></div>
+      <div class="cat__items">
+        <div class="mrow" data-reveal><span class="mrow__name">Iced Americano</span><span class="mrow__price">₹205</span><span class="mrow__desc">Espresso served over ice for a bold, refreshing coffee.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Iced Latte</span><span class="mrow__price">₹235</span><span class="mrow__desc">Chilled espresso with milk over ice.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Vanilla Bean Iced Latte</span><span class="mrow__price">₹265</span><span class="mrow__desc">Iced latte with smooth vanilla bean flavour.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Spanish Iced Latte</span><span class="mrow__price">₹275</span><span class="mrow__desc">Sweet and creamy iced latte with a bold coffee base.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Orange Americano</span><span class="mrow__price">₹275</span><span class="mrow__desc">A citrusy twist on the classic Americano.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Iced Mocha</span><span class="mrow__price">₹265</span><span class="mrow__desc">Espresso, chocolate and milk served cold.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Espresso Tonic</span><span class="mrow__price">₹295</span><span class="mrow__desc">Espresso mixed with tonic water for a bright, fizzy drink.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Vienna Special Latte</span><span class="mrow__price">₹355</span><span class="mrow__desc">Espresso topped with cream for a smooth, indulgent coffee.</span></div>
+      </div>
+    </section>
+
+    <section class="cat" id="manual-brewing">
+      <div class="cat__head" data-reveal><h2>Manual Brewing</h2><span class="cat__rule"></span></div>
+      <div class="cat__items">
+        <div class="mrow" data-reveal><span class="mrow__name">Pour Over</span><span class="mrow__price">₹245</span><span class="mrow__desc">Hand-brewed coffee with a clean and balanced flavour.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Iced Pour Over</span><span class="mrow__price">₹255</span><span class="mrow__desc">A chilled version of our pour-over coffee.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Cold Brew</span><span class="mrow__price">₹205</span><span class="mrow__desc">Slowly steeped coffee with a smooth, low-acid taste.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">French Press</span><span class="mrow__price">₹225</span><span class="mrow__desc">Rich, full-bodied coffee brewed in a French press.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Vietnamese Cold Brew</span><span class="mrow__price">₹285</span><span class="mrow__desc">Strong brewed coffee with a bold, smooth finish.</span></div>
+      </div>
+    </section>
+
+    <section class="cat" id="frappe">
+      <div class="cat__head" data-reveal><h2>Frappe Coffee</h2><span class="cat__rule"></span></div>
+      <div class="cat__items">
+        <div class="mrow" data-reveal><span class="mrow__name">Classic Frappe</span><span class="mrow__price">₹250</span><span class="mrow__desc">A chilled blended coffee drink, smooth and creamy.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Hazelnut Frappe</span><span class="mrow__price">₹290</span><span class="mrow__desc">A frappe with a rich hazelnut flavour.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Vanilla Frappe</span><span class="mrow__price">₹290</span><span class="mrow__desc">A creamy frappe with sweet vanilla notes.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Caramel Frappe</span><span class="mrow__price">₹290</span><span class="mrow__desc">A blended coffee drink with caramel sweetness.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Chocolate Hazelnut Frappe</span><span class="mrow__price">₹330</span><span class="mrow__desc">A rich blend of chocolate and hazelnut flavours.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Irish Frappe</span><span class="mrow__price">₹330</span><span class="mrow__desc">A smooth frappe with an Irish-style flavour (non-alcoholic).</span></div>
+      </div>
+    </section>
+
+    <section class="cat" id="hot-chocolate">
+      <div class="cat__head" data-reveal><h2>Hot Chocolate</h2><span class="cat__rule"></span></div>
+      <div class="cat__items">
+        <div class="mrow" data-reveal><span class="mrow__name">Classic Hot Chocolate</span><span class="mrow__price">₹245</span><span class="mrow__desc">A warm, rich chocolate drink.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Hazelnut Hot Chocolate</span><span class="mrow__price">₹275</span><span class="mrow__desc">Hot chocolate with a smooth hazelnut flavour.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Coconut Hot Chocolate</span><span class="mrow__price">₹275</span><span class="mrow__desc">Hot chocolate with a light coconut twist.</span></div>
+      </div>
+    </section>
+
+    <section class="cat" id="specialty-tea">
+      <div class="cat__head" data-reveal><h2>Specialty Tea</h2><span class="cat__rule"></span></div>
+      <div class="cat__items">
+        <div class="mrow" data-reveal><span class="mrow__name">Lavender Rosemary Black Tea</span><span class="mrow__price">₹245</span><span class="mrow__desc">Aromatic black tea with lavender and rosemary notes.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Rose White Tea</span><span class="mrow__price">₹285</span><span class="mrow__desc">Delicate white tea infused with rose.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Jasmine Green Tea</span><span class="mrow__price">₹275</span><span class="mrow__desc">Fragrant green tea with a jasmine aroma.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Saffron Kawa Green Tea</span><span class="mrow__price">₹295</span><span class="mrow__desc">A warm green tea with saffron and kawa-style flavours.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Lemon Tea</span><span class="mrow__price">₹175</span><span class="mrow__desc">A refreshing tea with a bright lemon flavour.</span></div>
+      </div>
+    </section>
+
+    <section class="cat" id="matcha">
+      <div class="cat__head" data-reveal><h2>Matcha</h2><span class="cat__rule"></span></div>
+      <div class="cat__items">
+        <div class="mrow" data-reveal><span class="mrow__name">Matcha Latte</span><span class="mrow__price">₹335</span><span class="mrow__desc">Smooth matcha blended with milk for a creamy finish.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Iced Matcha Latte</span><span class="mrow__price">₹355</span><span class="mrow__desc">Iced matcha latte served chilled and refreshing.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Dirty Matcha</span><span class="mrow__price">₹375</span><span class="mrow__desc">Matcha paired with espresso for a bold flavour.</span></div>
+      </div>
+    </section>
+
+    <section class="cat" id="mojito">
+      <div class="cat__head" data-reveal><h2>Mojito</h2><span class="cat__rule"></span></div>
+      <div class="cat__items">
+        <div class="mrow" data-reveal><span class="mrow__name">Lemon Mint Mojito</span><span class="mrow__price">₹210</span><span class="mrow__desc">A refreshing lemon and mint cooler.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Blue Mojito</span><span class="mrow__price">₹210</span><span class="mrow__desc">A vibrant blue mojito with a fruity, cooling taste.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Green Apple Mojito</span><span class="mrow__price">₹210</span><span class="mrow__desc">A crisp mojito with green apple flavour.</span></div>
+      </div>
+    </section>
+
+    <section class="cat" id="iced-tea">
+      <div class="cat__head" data-reveal><h2>Iced Tea</h2><span class="cat__rule"></span></div>
+      <div class="cat__items">
+        <div class="mrow" data-reveal><span class="mrow__name">Classic Lemon Iced Tea</span><span class="mrow__price">₹190</span><span class="mrow__desc">Lemon infused with premium black tea, served over ice.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Lemon Mint Iced Tea</span><span class="mrow__price">₹190</span><span class="mrow__desc">Zesty lemon and mint leaves with premium black tea, over ice.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Peach Iced Tea</span><span class="mrow__price">₹190</span><span class="mrow__desc">A delicate fusion of sweet peach nectar and artisanal tea, over ice.</span></div>
+      </div>
+    </section>
+
+    <section class="cat" id="milkshakes">
+      <div class="cat__head" data-reveal><h2>Milkshakes</h2><span class="cat__rule"></span></div>
+      <div class="cat__items">
+        <div class="mrow" data-reveal><span class="mrow__name">Avocado Shake</span><span class="mrow__price">₹370</span><span class="mrow__desc">Creamy and naturally sweet, blended with fresh, ripe avocados.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Oreo Shake</span><span class="mrow__price">₹245</span><span class="mrow__desc">A rich, indulgent treat packed with crushed Oreo and creamy vanilla.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Chocolate Shake</span><span class="mrow__price">₹255</span><span class="mrow__desc">Rich, decadent dark chocolate ganache, blended to perfection.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Blueberry Shake</span><span class="mrow__price">₹255</span><span class="mrow__desc">A refreshing, fruity blend bursting with real blueberries.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Strawberry Shake</span><span class="mrow__price">₹255</span><span class="mrow__desc">A classic favourite made with fresh, juicy strawberries and rich milk.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Energy Booster Shake</span><span class="mrow__price">₹375</span><span class="mrow__desc">A nutrient-packed powerhouse to fuel your day and support recovery.</span></div>
+      </div>
+    </section>
+
+    <section class="cat" id="juices">
+      <div class="cat__head" data-reveal><h2>Juices</h2><span class="cat__rule"></span></div>
+      <div class="cat__items">
+        <div class="mrow" data-reveal><span class="mrow__name">Pure Orange Juice</span><span class="mrow__price">₹250</span><span class="mrow__desc">100% freshly squeezed orange for a vibrant start.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Beetroot Ginger Carrot Juice</span><span class="mrow__price">₹280</span><span class="mrow__desc">An earthy blend of beetroot and sweet carrot with a zesty ginger kick.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Ginger Carrot Orange Juice</span><span class="mrow__price">₹280</span><span class="mrow__desc">A bright mix of citrusy orange and sweet carrot, warmed with ginger.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Apple Juice</span><span class="mrow__price">₹250</span><span class="mrow__desc">Crisp, sweet and pure — freshly squeezed from premium apples.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Apple Beetroot Juice</span><span class="mrow__price">₹280</span><span class="mrow__desc">A balanced, nutrient-rich mix of sweet apples and earthy beetroot.</span></div>
+      </div>
+    </section>
+
+    <section class="cat" id="first-bite">
+      <div class="cat__head" data-reveal><h2>First Bite</h2><span class="cat__rule"></span></div>
+      <div class="cat__items">
+        <div class="mrow" data-reveal><span class="mrow__name">Peri Peri Fries</span><span class="mrow__price">₹275</span><span class="mrow__desc">Classic spicy peri-peri seasoned bites.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Parsley Garlic Fries</span><span class="mrow__price">₹335</span><span class="mrow__desc">Crispy fries tossed with fresh parsley and aromatic garlic.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Potato V-Crispers</span><span class="mrow__price">₹335</span><span class="mrow__desc">Thick-cut V-shaped potato crisps, golden and crunchy.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Chicken Nuggets</span><span class="mrow__price">₹285</span><span class="mrow__desc">Tender chicken nuggets served with a dipping sauce.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Crispy Chicken</span><span class="mrow__price">₹335</span><span class="mrow__desc">Perfectly seasoned crispy chicken bites.</span></div>
+      </div>
+    </section>
+
+    <section class="cat" id="sandwiches">
+      <div class="cat__head" data-reveal><h2>Sandwiches</h2><span class="cat__rule"></span></div>
+      <div class="cat__items">
+        <div class="mrow" data-reveal><span class="mrow__name">Crispy Mix Veg</span><span class="mrow__price">₹280</span><span class="mrow__desc">A fresh vegetable medley with a crispy crunch in every bite.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Corn &amp; Jalapeños</span><span class="mrow__price">₹285</span><span class="mrow__desc">Sweet corn and spicy jalapeños for a classic kick.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Confit Cherry Tomato Pesto</span><span class="mrow__price">₹325</span><span class="mrow__desc">Slow-cooked cherry tomatoes and fragrant basil pesto.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Peri Peri Paneer</span><span class="mrow__price">₹325</span><span class="mrow__desc">Soft paneer cubes tossed in bold peri-peri spices.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Grilled Chicken Tomato Pesto</span><span class="mrow__price">₹355</span><span class="mrow__desc">Grilled chicken with rich tomato pesto and fresh greens.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Grilled Herb Chicken with Egg</span><span class="mrow__price">₹355</span><span class="mrow__desc">Herb-marinated grilled chicken topped with a cooked egg.</span></div>
+      </div>
+    </section>
+
+    <section class="cat" id="burgers">
+      <div class="cat__head" data-reveal><h2>Burgers</h2><span class="cat__rule"></span></div>
+      <div class="cat__items">
+        <div class="mrow" data-reveal><span class="mrow__name">Spinach Corn</span><span class="mrow__price">₹245</span><span class="mrow__desc">A wholesome spinach-corn patty with creamy sauce and fresh toppings.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Classic Veg</span><span class="mrow__price">₹285</span><span class="mrow__desc">A crispy vegetable patty with lettuce, tomato and house sauce.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Grilled Chicken</span><span class="mrow__price">₹345</span><span class="mrow__desc">A grilled chicken patty with crisp vegetables and flavourful sauce.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Cheese Filled Chicken</span><span class="mrow__price">₹345</span><span class="mrow__desc">Juicy chicken stuffed with melted cheese and fresh toppings.</span></div>
+      </div>
+    </section>
+
+    <section class="cat" id="pasta">
+      <div class="cat__head" data-reveal><h2>Pasta</h2><span class="cat__rule"></span></div>
+      <div class="cat__items">
+        <div class="mrow" data-reveal><span class="mrow__name">White Sauce Pasta</span><span class="mrow__price">₹385</span><span class="mrow__desc">Creamy pasta in a rich white sauce with herbs and seasoning.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Basil Pesto Pasta</span><span class="mrow__price">₹385</span><span class="mrow__desc">Pasta tossed in fresh basil pesto for a fragrant, herby flavour.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Spaghetti Aglio e Olio</span><span class="mrow__price">₹330</span><span class="mrow__desc">Classic spaghetti tossed in olive oil, garlic and light seasoning.</span></div>
+      </div>
+    </section>
+
+    <section class="cat" id="bake-house">
+      <div class="cat__head" data-reveal><h2>Bake House</h2><span class="cat__rule"></span></div>
+      <div class="cat__items">
+        <div class="mrow" data-reveal><span class="mrow__name">Brownie</span><span class="mrow__price">₹190</span><span class="mrow__desc">A fudgy chocolate brownie with a rich, dense texture.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Butter Croissant</span><span class="mrow__price">₹210</span><span class="mrow__desc">A soft, flaky and buttery classic croissant.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Chocolate Croissant</span><span class="mrow__price">₹250</span><span class="mrow__desc">A golden croissant filled with rich chocolate.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Cinnamon Rolls</span><span class="mrow__price">₹230</span><span class="mrow__desc">A soft roll swirled with cinnamon and a sweet glaze.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Korean Bun</span><span class="mrow__price">₹340</span><span class="mrow__desc">A soft bun inspired by Korean-style bakery favourites.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Veg Croissant Sandwich</span><span class="mrow__price">₹355</span><span class="mrow__desc">A flaky croissant filled with fresh vegetables and creamy dressing.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Grilled Chicken Pesto Croissant Sandwich</span><span class="mrow__price">₹390</span><span class="mrow__desc">A buttery croissant filled with grilled chicken and pesto.</span></div>
+      </div>
+    </section>
+
+    <section class="cat" id="breads">
+      <div class="cat__head" data-reveal><h2>Breads</h2><span class="cat__rule"></span></div>
+      <div class="cat__items">
+        <div class="mrow" data-reveal><span class="mrow__name">Garlic Bread with Cheese</span><span class="mrow__price">₹330</span><span class="mrow__desc">Toasted bread topped with garlic butter and melted cheese.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Cheese Chilli Bread</span><span class="mrow__price">₹330</span><span class="mrow__desc">Crispy bread topped with cheese and a mild chilli flavour.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Tomato Garlic Bread</span><span class="mrow__price">₹329</span><span class="mrow__desc">Fresh toasted bread with tomato, garlic and herbs.</span></div>
+      </div>
+    </section>
+
+    <section class="cat" id="breakfast">
+      <div class="cat__head" data-reveal><h2>All-Day Breakfast</h2><span class="cat__rule"></span></div>
+      <div class="cat__items">
+        <div class="mrow" data-reveal><span class="mrow__name">French Toast</span><span class="mrow__price">₹285</span><span class="mrow__desc">Crispy golden toast with a soft, fluffy centre, served with honey.</span></div>
+        <div class="mrow" data-reveal><span class="mrow__name">Omelette Platter with Chicken Sausage</span><span class="mrow__price">₹330</span><span class="mrow__desc">A hearty omelette served with chicken sausage.</span></div>
+      </div>
+    </section>
+    </div> <!-- .menu-content -->
+
+    <div class="center" style="margin-top:3rem"><a href="location.html" class="pill pill--lg">Visit Us Today →</a></div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <div class="footer__logo-wrap"><img class="footer__mark" src="assets/img/logo.svg" alt="Vienna" /><span class="footer__logo">Vienna<i>.</i></span></div>
+        <p>Slow mornings and good coffee, in the heart of Balewadi, Pune.</p>
+        <address class="footer__address">Shop No. 02, Vienna Specialty Coffee,<br/>Celestial One Building, Madhuban Society Rd,<br/>Patil Nagar, Balewadi, Pune, Maharashtra 411045<br/><a href="https://maps.app.goo.gl/frXCgHKVQp61jD3B6" target="_blank" rel="noopener">Get directions →</a></address>
+        <div class="footer__social"><a href="https://www.instagram.com/vienna_specialty_coffee/?hl=en" target="_blank" rel="noopener">Instagram</a><a href="https://wa.me/919623325634" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:ajayraskarsai@gmail.com">Email</a></div>
+      </div>
+      <div class="footer__col"><h4>Explore</h4><a href="index.html" class="footer__link">Home</a><a href="story.html" class="footer__link">Our Story</a><a href="experience.html" class="footer__link">Experience</a></div>
+      <div class="footer__col"><h4>Hours</h4><p>Mon–Fri · 8am – 11pm</p><p>Sat–Sun · 8am – 12am</p></div>
+      <div class="footer__col"><h4>Contact</h4><p>+91 96233 25634</p><p>ajayraskarsai@gmail.com</p></div>
+    </div>
+    <div class="footer__bottom"><span>© 2026 Vienna Specialty Coffee</span><a href="index.html" class="footer__link">Home ↑</a></div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

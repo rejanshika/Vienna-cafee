@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Story — Vienna Specialty Coffee</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,900;1,9..144,400;1,9..144,600&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+</head>
+<body>
+  <div class="cursor" data-cursor></div>
+  <div class="curtain" data-curtain>
+    <img class="curtain__logo" src="assets/img/logo.svg" alt="Vienna" />
+    <span class="curtain__word">Our Story</span>
+    <div class="curtain__bar"><span data-curtain-bar></span></div>
+  </div>
+  <button class="sound-toggle" data-sound-toggle>🔊 Music</button>
+
+  <header class="topbar">
+    <a href="index.html" class="topbar__logo" aria-label="Vienna Specialty Coffee"><img src="assets/img/logo.svg" alt="Vienna" /></a>
+    <nav class="topbar__links">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="story.html" class="active">Our Story</a>
+      <a href="experience.html">Experience</a>
+      <a href="location.html">Location</a>
+    </nav>
+  </header>
+
+  <section class="page-hero">
+    <p class="page-hero__eyebrow" data-reveal>From the road to a room of our own</p>
+    <h1 class="page-hero__title" data-giant>STORY</h1>
+    <p class="page-hero__sub" data-reveal>Every great cup has a story behind it. Ours began with one barista, a small obsession with extraction, and a setup light enough to take anywhere — and it grew into Vienna.</p>
+  </section>
+
+  <!-- The Journey timeline -->
+  <section class="journey section--light">
+    <p class="eyebrow" data-reveal>The Journey</p>
+    <h2 class="h2" data-reveal>Four Stops On The Way Here.</h2>
+
+    <div class="jstep" data-reveal>
+      <span class="jstep__num">01</span>
+      <div class="jstep__body">
+        <h3>The Spark</h3>
+        <p>It started behind the bar. As a barista, the precision of a clean extraction — and the connection made over a single, well-pulled shot — turned a job into a calling. This is where the love for specialty coffee caught fire.</p>
+      </div>
+      <div class="jstep__img"><img src="assets/img/journey-01.webp" alt="The spark" /></div>
+    </div>
+
+    <div class="jstep" data-reveal>
+      <span class="jstep__num">02</span>
+      <div class="jstep__body">
+        <h3>The Hustle</h3>
+        <p>The mission went mobile. A first simple setup hit the road — events, pop-ups, new crowds every week. It was pure experimentation: serving fast, refining technique, and learning exactly what people came back for.</p>
+      </div>
+      <div class="jstep__img"><img src="assets/img/journey-02.webp" alt="The hustle" /></div>
+    </div>
+
+    <div class="jstep" data-reveal>
+      <span class="jstep__num">03</span>
+      <div class="jstep__body">
+        <h3>Finding A Home</h3>
+        <p>Then came a fixed spot — a first dedicated kiosk in Hinjewadi. For two years it was more than a coffee stop; it was a neighbourhood corner where regulars slowly became family.</p>
+      </div>
+      <div class="jstep__img"><img src="assets/img/journey-03.webp" alt="Finding a home" /></div>
+    </div>
+
+    <div class="jstep" data-reveal>
+      <span class="jstep__num">04</span>
+      <div class="jstep__body">
+        <h3>The Evolution</h3>
+        <p>Growth asked for more. We upgraded the kiosk, widened the menu, and tested our limits — quietly laying the foundation for the room we run today.</p>
+      </div>
+      <div class="jstep__img"><img src="assets/img/journey-04.webp" alt="The evolution" /></div>
+    </div>
+  </section>
+
+  <!-- Destination -->
+  <section class="split">
+    <div class="split__media" data-reveal><img src="assets/img/destination.webp" alt="Inside Vienna" /></div>
+    <div class="split__text">
+      <p class="eyebrow" data-reveal>The Destination</p>
+      <h2 class="h2" data-reveal>The Dream Finally Has An <span class="h2-em">Address.</span></h2>
+      <p class="lead" data-reveal>Everything learned on the road lives in this room — the precision of the bar, the warmth of the pop-ups, the community of the kiosk. We'd love for you to be part of it.</p>
+      <a href="location.html" class="pill" data-reveal>Visit us in Balewadi →</a>
+    </div>
+  </section>
+
+  <!-- Gratitude -->
+  <section class="quote">
+    <p data-reveal>“The best part of this journey is <em>you.</em> You didn't just buy coffee — you kept a dream caffeinated long enough to come true. Pull up a chair. Stay a while.”</p>
+    <cite data-reveal>— With gratitude, The Vienna Team</cite>
+  </section>
+
+  <section class="cta">
+    <span class="stroke stroke--c1"></span><span class="stroke stroke--c2"></span>
+    <p class="eyebrow center" data-reveal>Come Sit With Us</p>
+    <h2 class="cta__title" data-reveal>Share The Table With Us.</h2>
+    <div class="center cta__actions" data-reveal>
+      <a href="menu.html" class="pill pill--lg">View Full Menu →</a>
+      <a href="experience.html" class="pill pill--ghost pill--lg">The Experience</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <div class="footer__logo-wrap"><img class="footer__mark" src="assets/img/logo.svg" alt="Vienna" /><span class="footer__logo">Vienna<i>.</i></span></div>
+        <p>Slow mornings and good coffee, in the heart of Balewadi, Pune.</p>
+        <address class="footer__address">Shop No. 02, Vienna Specialty Coffee,<br/>Celestial One Building, Madhuban Society Rd,<br/>Patil Nagar, Balewadi, Pune, Maharashtra 411045<br/><a href="https://maps.app.goo.gl/frXCgHKVQp61jD3B6" target="_blank" rel="noopener">Get directions →</a></address>
+        <div class="footer__social"><a href="https://www.instagram.com/vienna_specialty_coffee/?hl=en" target="_blank" rel="noopener">Instagram</a><a href="https://wa.me/919623325634" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:ajayraskarsai@gmail.com">Email</a></div>
+      </div>
+      <div class="footer__col"><h4>Explore</h4><a href="index.html" class="footer__link">Home</a><a href="menu.html" class="footer__link">Menu</a><a href="experience.html" class="footer__link">Experience</a></div>
+      <div class="footer__col"><h4>Hours</h4><p>Mon–Fri · 8am – 11pm</p><p>Sat–Sun · 8am – 12am</p></div>
+      <div class="footer__col"><h4>Contact</h4><p>+91 96233 25634</p><p>ajayraskarsai@gmail.com</p></div>
+    </div>
+    <div class="footer__bottom"><span>© 2026 Vienna Specialty Coffee</span><a href="index.html" class="footer__link">Home ↑</a></div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
